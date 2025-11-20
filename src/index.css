@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+
+.bg-grid-pattern {
+  background-color: #000000;
+  opacity: 1;
+  background-image:
+    linear-gradient(#494949 1px, transparent 1px),
+    linear-gradient(to right, #494949 1px, #252525 1px);
+  background-size: 20px 20px;
+}
